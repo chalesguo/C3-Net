@@ -1,0 +1,12 @@
+# Minimal dependencies for the released C3-Net architecture package.
+#
+# Required:
+torch
+#
+# Optional:
+# xformers
+#
+# Notes:
+# - torchvision is not required by the current compact release.
+# - timm is not required by the current simplified DINOv2 loader.
+# - numpy / scipy are not required by the released model package itself.
